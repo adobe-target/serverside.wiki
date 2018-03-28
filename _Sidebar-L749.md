@@ -1,6 +1,0 @@
-### [L749: Server Side Personalization Lab at Adobe Summit 2018](https://github.com/adobe-target/serverside/wiki/L749:-Server-Side-Personalization-Lab-at-Adobe-Summit-2018)
-### [A1. Introduction to Server Side Personalization with Adobe Target](https://github.com/adobe-target/serverside/wiki/A1.-Introduction-to-Server-Side-Personalization-with-Adobe-Target)
-### [A2. Learn Target Server Side APIs using Postman](https://github.com/adobe-target/serverside/wiki/A3.-Learn-Target-APIs-using-Postman)
-### [A3. Implement Target Node.js SDK for a React.js application](https://github.com/adobe-target/serverside/wiki/A4.-Implement-Target-Node.js-SDK-for-a-React.js-application)
-### [A4. Setting up an Adobe I/O Integration](https://github.com/adobe-target/serverside/wiki/A2.-Setting-up-a-Adobe.io-Integration)
-### [A5. Debugging Target on the server side](https://github.com/adobe-target/serverside/wiki/A5.-Debugging-Target-on-the-server-side)
