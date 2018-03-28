@@ -9,6 +9,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 ### Step 2 : Create the Target Location (mbox) in the react app
 
 2a. Open Brackets and navigate to src > routes > ab.js
+
 ![serverside-a3-file-nav](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-file-nav-v2.png)
 
 2b. In the ab.js file, `z1-serverside-ab` is the name of the target location. Replace z1 with your unique user number.
@@ -27,7 +28,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 3c. Select the 'Other/API' option and then select 'No property restrictions'. Click Next
 
-![serverside-l3-select-form](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-l3-select-form-v2.png)
+![serverside-l3-select-form](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/mobile-l3-select-form-v2.png)
 
 3d. Rename your activity. Prefix your activity with your user number followed by L4242. (Eg: K7-L479 AB Test).
 
