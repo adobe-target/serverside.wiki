@@ -56,7 +56,7 @@ Make sure you know your unique user number. Your unique user number is on the pa
 
 3i. Click 'Next' and review your test setup. 
 
-![serverside-a3-target-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-target-review.png) 
+![serverside-a3-target-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-target-review-v2.png) 
 
 3j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Target' as your reporting source. 
 
