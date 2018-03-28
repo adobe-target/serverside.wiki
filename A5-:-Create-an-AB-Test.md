@@ -59,3 +59,25 @@ Make sure you know your unique user number. Your unique user number is on the pa
 ![serverside-a3-target-review](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-target-review.png) 
 
 3j. Click 'Next' to go to the Goal & Settings screen. On this screen, select 'Adobe Target' as your reporting source. 
+
+Select Viewed an mbox > conversion > order-complete
+
+![mobile-a1-review-target-reporting](https://raw.githubusercontent.com/adobe-target/mobile-lab/master/wiki-images/mobile-a1-review-target-reporting.png)
+
+In this lab exercise, we are using Target as a reporting source. You also have the option to use Analytics as a reporting source and choose one of your analytics metrics as your goal. While we won't be doing that in this lab, we will review the set up process and the results in Analytics in one of the subsequent exercises. 
+
+3k. Click 'Save' and wait a few seconds for the activity to sync. Once it syncs, click on Activate
+
+![serverside-a3-activate-test](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-a3-activate-test-v2.png) 
+
+### Step 4 : Restart and the node app and verify your AB Test
+
+4a. Open your terminal and press `Control + C`. The control key is on the bottom left right corner. This will terminate your current app. 
+
+4b. Run the app 
+![serverside-a1-run-app](https://github.com/adobe-target/serverside-testing/blob/master/wiki-images/serverside-a1-run-app.png)
+4b. Go to http://localhost:5000/ab in your browser or refresh the page if you already have it open. 
+
+4c. You should now be seeing one of the three experiences. 
+
+![serverside-img-experience-b](https://raw.githubusercontent.com/adobe-target/serverside-testing/master/wiki-images/serverside-img-experience-b-v2.png) 
